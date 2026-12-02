@@ -1,0 +1,10 @@
+{
+  "name": "Appli musiciens (prototype)",
+  "short_name": "Jam",
+  "start_url": "./#/ecoute",
+  "display": "standalone",
+  "background_color": "#121110",
+  "theme_color": "#121110",
+  "lang": "fr",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
